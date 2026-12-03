@@ -1,4 +1,4 @@
-/* Holy Ghost Plumbing — "Holy Glow" theme (electric blue, ice white, halo gold) */
+/* Holy Ghost Plumbing — "Holy Glow" theme: electric blue, ice white, halo gold, gothic lettering, pipe trim */
 :root {
   /* Colors pulled from the Holy Ghost Plumbing logo */
   --bg: #00010a;
@@ -37,7 +37,7 @@ body {
 }
 img { max-width: 100%; display: block; }
 a { color: inherit; }
-h1, h2, h3 { font-family: "Fredoka", "Inter", sans-serif; line-height: 1.12; margin: 0 0 .5em; color: var(--white); }
+h1, h2, h3 { font-family: "Cinzel", Georgia, serif; line-height: 1.12; margin: 0 0 .5em; color: var(--white); }
 h1 { font-size: clamp(2.3rem, 5.5vw, 4rem); text-shadow: 0 0 18px rgba(110,200,246,.55), 0 0 44px rgba(255,194,74,.3); }
 h2 { font-size: clamp(1.8rem, 3.6vw, 2.7rem); text-shadow: 0 0 16px rgba(42,127,255,.7), 0 0 36px rgba(255,194,74,.35); }
 h3 { font-size: 1.18rem; }
@@ -96,7 +96,7 @@ h3 { font-size: 1.18rem; }
 .brand { display: flex; align-items: center; gap: .65rem; text-decoration: none; }
 .brand img { filter: drop-shadow(0 0 10px rgba(110,200,246,.6)); }
 .brand-text { display: flex; flex-direction: column; line-height: 1.05; }
-.brand-text strong { font-family: "Fredoka", sans-serif; font-size: 1.35rem; color: #fff; text-shadow: var(--glow-sm); }
+.brand-text strong { font-family: "Cinzel", Georgia, serif; font-size: 1.35rem; color: #fff; text-shadow: var(--glow-sm); }
 .brand-text small { font-size: .78rem; color: var(--muted); letter-spacing: .06em; }
 .nav { display: flex; align-items: center; gap: 1.6rem; }
 .nav a:not(.btn) { text-decoration: none; font-weight: 500; color: var(--muted); transition: color .2s, text-shadow .2s; }
@@ -137,7 +137,7 @@ h3 { font-size: 1.18rem; }
 /* Stats strip */
 .strip { border-block: 1px solid var(--line); background: linear-gradient(90deg, rgba(42,127,255,.08), rgba(255,194,74,.08)); }
 .strip-inner { display: grid; grid-template-columns: repeat(4, 1fr); text-align: center; padding: 1.6rem 0; }
-.stat strong { display: block; font-family: "Fredoka", sans-serif; font-size: 2.2rem; color: #fff; text-shadow: 0 0 10px var(--cyan), 0 0 28px var(--blue), 0 0 46px var(--gold); }
+.stat strong { display: block; font-family: "Cinzel", Georgia, serif; font-size: 2.2rem; color: #fff; text-shadow: 0 0 10px var(--cyan), 0 0 28px var(--blue), 0 0 46px var(--gold); }
 .stat span { color: var(--muted); font-size: .9rem; }
 
 /* Sections & cards */
@@ -182,7 +182,7 @@ input[type=range]::-moz-range-thumb { width: 20px; height: 20px; border: 0; bord
 @keyframes fall { from { top: 8px; opacity: 1; } to { top: 44px; opacity: 0; } }
 .drip-results { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; text-align: center; }
 .drip-results div { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: .7rem .3rem; }
-.drip-results strong { display: block; font-family: "Fredoka", sans-serif; font-size: 1.4rem; color: #fff; text-shadow: var(--glow-sm); }
+.drip-results strong { display: block; font-family: "Cinzel", Georgia, serif; font-size: 1.4rem; color: #fff; text-shadow: var(--glow-sm); }
 .drip-results span { font-size: .75rem; color: var(--muted); }
 
 .checklist { list-style: none; padding: 0; margin: 0; display: grid; gap: .5rem; counter-reset: c; }
@@ -199,7 +199,7 @@ input[type=range]::-moz-range-thumb { width: 20px; height: 20px; border: 0; bord
 /* Steps */
 .steps { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; margin-top: 2.2rem; }
 .steps p { color: var(--muted); margin: 0; font-size: .94rem; }
-.step-num { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; border: 1.5px solid var(--cyan); font-family: "Fredoka", sans-serif; font-weight: 600; margin-bottom: .8rem; box-shadow: var(--glow); }
+.step-num { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; border: 1.5px solid var(--cyan); font-family: "Cinzel", Georgia, serif; font-weight: 600; margin-bottom: .8rem; box-shadow: var(--glow); }
 
 /* Why */
 .why-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
@@ -230,7 +230,7 @@ input::placeholder, textarea::placeholder { color: #6b788c; }
 input[type=date] { color-scheme: dark; }
 input:focus, select:focus, textarea:focus { outline: none; border-color: var(--cyan); box-shadow: var(--glow); }
 .quote-inner { display: grid; grid-template-columns: .8fr 1.2fr; gap: 3rem; align-items: start; }
-.big-phone { display: inline-block; font-family: "Fredoka", sans-serif; font-size: clamp(2rem, 4.4vw, 2.8rem); text-decoration: none; margin-top: 1rem; }
+.big-phone { display: inline-block; font-family: "Cinzel", Georgia, serif; font-size: clamp(2rem, 4.4vw, 2.8rem); text-decoration: none; margin-top: 1rem; }
 .quote-form { display: grid; gap: 1rem; }
 .quote-form label { display: grid; gap: .35rem; font-weight: 600; font-size: .9rem; color: var(--text); }
 .row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
@@ -303,3 +303,42 @@ details p { color: var(--muted); margin: .7rem 0 0; }
   .reveal { opacity: 1; transform: none; filter: none; }
   html { scroll-behavior: auto; }
 }
+
+/* ---------- Holy Ghost theme: gothic lettering, gold-trimmed plaques, pipe trim ---------- */
+:root {
+  --gothic: "Grenze Gotisch", "Cinzel", Georgia, serif;
+  --gold-line: rgba(255,194,74,.45);
+  --pipe: linear-gradient(180deg, #d9dee6 0%, #8a93a1 35%, #4a5260 60%, #9aa3b0 85%, #5b6370 100%);
+  --plaque: linear-gradient(180deg, #1f5fc9 0%, #0f3468 55%, #001b4f 100%);
+}
+h1, .brand-text strong { font-family: var(--gothic); font-weight: 800; letter-spacing: .01em; }
+h1 { font-size: clamp(2.6rem, 6vw, 4.6rem); line-height: 1.05; text-shadow: 0 0 1px #ffe2a0, 0 2px 0 rgba(255,194,74,.55), 0 0 18px rgba(110,200,246,.6), 0 0 44px rgba(42,127,255,.45); }
+.brand-text strong { font-size: 1.55rem; text-shadow: 0 1px 0 rgba(255,194,74,.7), 0 0 10px rgba(110,200,246,.6); }
+.brand-text small { font-family: "Cinzel", Georgia, serif; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #e9eef5; }
+h2, h3, .stat strong, .big-phone, .step-num { letter-spacing: .03em; }
+h2 { text-transform: uppercase; text-shadow: 0 2px 0 rgba(255,194,74,.35), 0 0 16px rgba(42,127,255,.7), 0 0 36px rgba(110,200,246,.3); }
+.eyebrow { color: var(--gold); }
+
+/* Primary buttons look like the logo's "PLUMBING" banner: navy plaque with gold trim */
+.btn-primary { background: var(--plaque); color: #fff; border-color: var(--gold); font-family: "Cinzel", Georgia, serif; font-weight: 800; letter-spacing: .04em;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.25), 0 0 0 2px rgba(0,1,10,.9), 0 0 0 3px var(--gold-line), 0 0 22px rgba(42,127,255,.55); }
+.btn-primary:hover { box-shadow: inset 0 1px 0 rgba(255,255,255,.3), 0 0 0 2px rgba(0,1,10,.9), 0 0 0 3px var(--gold), 0 0 32px rgba(110,200,246,.7), 0 0 60px rgba(255,194,74,.25); }
+.btn-ghost { font-family: "Cinzel", Georgia, serif; font-weight: 700; letter-spacing: .04em; }
+
+/* Cards get a gold-trimmed plaque edge */
+.card, .why-list li, details { border-color: var(--gold-line); box-shadow: inset 0 0 0 1px rgba(110,200,246,.15), 0 0 22px rgba(42,127,255,.18), inset 0 1px 0 rgba(255,255,255,.08); }
+.service:hover, .service:focus-visible, .why-list li:hover { border-color: var(--gold); }
+.step-num { border-color: var(--gold); color: #fff; }
+
+/* Metal pipe trim like the logo's pipes */
+.site-header, .strip { border-bottom: 0; }
+.site-header::after, .strip::before, .strip::after, .site-footer::before {
+  content: ""; position: absolute; left: 0; right: 0; height: 5px; background: var(--pipe);
+  box-shadow: 0 0 10px rgba(110,200,246,.35);
+}
+.site-header::after { bottom: -5px; }
+.strip { position: relative; border-block: 0; }
+.strip::before { top: 0; } .strip::after { bottom: 0; }
+.site-footer { position: relative; border-top: 0; }
+.site-footer::before { top: 0; }
+.chips li.hit { background: var(--plaque); color: #fff; border-color: var(--gold); }
