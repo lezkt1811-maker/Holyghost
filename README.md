@@ -17,7 +17,7 @@ preferred day and time window. A "Copy Message" button is there as a backup.
 
 ## Going live (GitHub Pages)
 Settings → Pages → Source: **Deploy from a branch** → Branch: `main` / `(root)` → Save.
-The site will be at `https://lezkt1811-maker.github.io/holyghost/`.
+The site will be at `https://lezkt1811-maker.github.io/Holyghost/`.
 
 ## Editing
 - Phone number: search `8168799346` / `816-879-9346` in `index.html` and `script.js`
