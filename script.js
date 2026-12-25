@@ -1,7 +1,7 @@
 // Holy Ghost Plumbing Services — site behavior
 (function () {
-  const PHONE = "+18168799346";
-  const PHONE_PRETTY = "816-879-9346";
+  const PHONE = "+18166605920";
+  const PHONE_PRETTY = "816-660-5920";
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -64,7 +64,7 @@
     "Flush only the 3 P's: pee, poop, and paper. 🕊️",
     "Flushing your water heater once a year helps it last longer.",
     "KC freeze warning? Open cabinet doors under sinks on outside walls.",
-    "A running toilet can waste hundreds of gallons a day. Call us! 816-879-9346",
+    "A running toilet can waste hundreds of gallons a day. Call us! 816-660-5920",
     "Hair catchers in the shower = fewer clogs.",
     "Boo! Your plumbing problems are scared of us.",
   ];

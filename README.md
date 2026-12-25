@@ -1,7 +1,7 @@
 # Holy Ghost Plumbing Services
 
 Website for Holy Ghost Plumbing Services — plumbing within 10 miles of Gladstone, MO (Northland Kansas City).
-📞 **816-879-9346**
+📞 **816-660-5920**
 
 ## What's in it
 - `index.html` — the full one-page site: services, free tools, how it works, service area, booking form, FAQ
@@ -12,7 +12,7 @@ Website for Holy Ghost Plumbing Services — plumbing within 10 miles of Gladsto
 
 ## How the booking form works
 No server needed. The form checks the fields, then opens the visitor's texting app with a
-pre-written message to 816-879-9346 with their name, address, service, urgency,
+pre-written message to 816-660-5920 with their name, address, service, urgency,
 preferred day and time window. A "Copy Message" button is there as a backup.
 
 ## Going live (GitHub Pages)
@@ -20,5 +20,5 @@ Settings → Pages → Source: **Deploy from a branch** → Branch: `main` / `(r
 The site will be at `https://lezkt1811-maker.github.io/Holyghost/`.
 
 ## Editing
-- Phone number: search `8168799346` / `816-879-9346` in `index.html` and `script.js`
+- Phone number: search `8166605920` / `816-660-5920` in `index.html` and `script.js`
 - Service area: `HOME`, `RADIUS_MI`, and the `AREAS` / `NEARBY` lists in the service area section of `script.js`
